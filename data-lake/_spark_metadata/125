@@ -1,0 +1,2 @@
+v1
+{"path":"file:///opt/spark/work-dir/data-lake/part-00000-1b888071-f3e7-4d90-995a-754ea8fce548-c000.snappy.parquet","size":4842129,"isDir":false,"modificationTime":1766940472019,"blockReplication":1,"blockSize":33554432,"action":"add"}
